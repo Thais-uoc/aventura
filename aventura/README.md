@@ -10,9 +10,3 @@ Aplicación web estática en español. Abrir index.html o servir la carpeta con 
 - assets/logo.png: logotipo generado con ChatGPT para la PEC2.
 
 No hay dependencias externas. Los datos se guardan en el navegador; no se sincronizan entre dispositivos. Las misiones se validan por declaración del usuario. La interfaz utiliza fuentes del sistema. 
-
-## Publicación
-Crear repositorio GitHub, subir el contenido de esta carpeta (index.html en la raíz), Settings > Pages > Deploy from a branch > main / root. Comprobar el enlace público en una ventana privada.
-
-## Pruebas pendientes de realizar en el dispositivo final
-Seleccionar cada categoría y tiempo; comprobar que las duraciones no superan el presupuesto; aceptar y completar una misión; verificar que no suma puntos dos veces; recargar; añadir una imagen; finalizar y consultar historial; probar teclado, móvil y compartir. Documentar resultados reales.
